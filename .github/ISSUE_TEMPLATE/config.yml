@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/yinchine/cratelo/security/policy
+    about: Please report security issues privately — do not open a public issue.
+  - name: Privacy questions
+    url: https://cratelo.getlifescheduler.com/privacy.html
+    about: Read the privacy policy before asking; it covers what we do and don't collect.
+  - name: Email support
+    url: mailto:yinchine@getlifescheduler.com
+    about: For non-public matters or file samples you'd rather not share publicly.
