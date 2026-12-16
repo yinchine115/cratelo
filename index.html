@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cratelo — HEIC Viewer &amp; PDF Merger for Windows</title>
+<meta name="description" content="Cratelo opens iPhone HEIC photos on Windows, converts them to JPG or PNG in batch, and merges images into PDF. Free trial, no account needed.">
+<link rel="canonical" href="https://cratelo.getlifescheduler.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cratelo — HEIC Viewer &amp; PDF Merger for Windows">
+<meta property="og:description" content="Open iPhone HEIC photos on Windows, batch convert to JPG/PNG, merge into PDF.">
+<meta property="og:url" content="https://cratelo.getlifescheduler.com/">
+<style>
+  :root{
+    --bg:#0b0f14; --bg2:#111823; --card:#151d29; --line:#222d3d;
+    --txt:#e6edf5; --txt2:#9fb0c6; --acc:#4dabf7; --acc2:#69db7c;
+    --warn:#ffd43b; --radius:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--txt);
+    font-family:"Segoe UI",-apple-system,"Microsoft YaHei",sans-serif;
+    line-height:1.65; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  a{color:var(--acc);text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  /* ---------- nav ---------- */
+  header{border-bottom:1px solid var(--line);background:rgba(11,15,20,.85);
+    position:sticky;top:0;z-index:50;backdrop-filter:blur(10px)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:62px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.15rem;
+    color:var(--txt);letter-spacing:.2px}
+  .logo:hover{text-decoration:none}
+  .logo .mark{width:26px;height:26px;border-radius:7px;
+    background:linear-gradient(135deg,var(--acc),#7048e8);
+    display:flex;align-items:center;justify-content:center;font-size:13px;color:#fff;font-weight:800}
+  .nav nav{display:flex;gap:26px;align-items:center;font-size:.92rem}
+  .nav nav a{color:var(--txt2)}
+  .nav nav a:hover{color:var(--txt);text-decoration:none}
+  @media(max-width:660px){.nav nav{display:none}}
+
+  /* ---------- hero ---------- */
+  .hero{padding:76px 0 60px;text-align:center}
+  .badge{display:inline-flex;align-items:center;gap:7px;font-size:.8rem;color:var(--txt2);
+    border:1px solid var(--line);border-radius:999px;padding:5px 13px;margin-bottom:22px}
+  .badge i{width:7px;height:7px;border-radius:50%;background:var(--acc2);font-style:normal}
+  h1{font-size:clamp(2.1rem,5vw,3.15rem);font-weight:800;letter-spacing:-.025em;line-height:1.12}
+  h1 .grad{background:linear-gradient(100deg,var(--acc),#b197fc 55%,var(--acc2));
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{margin:20px auto 0;max-width:640px;color:var(--txt2);font-size:1.1rem}
+  .cta{display:flex;gap:13px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+  .btn{display:inline-flex;align-items:center;gap:9px;padding:13px 24px;border-radius:11px;
+    font-weight:650;font-size:.98rem;transition:.18s;border:1px solid transparent;cursor:pointer}
+  .btn-p{background:var(--acc);color:#06121f}
+  .btn-p:hover{background:#74c0fc;text-decoration:none;transform:translateY(-1px)}
+  .btn-s{border-color:var(--line);color:var(--txt);background:var(--bg2)}
+  .btn-s:hover{border-color:#33445c;text-decoration:none;transform:translateY(-1px)}
+  .meta{margin-top:18px;font-size:.84rem;color:var(--txt2)}
+  .store-note{margin-top:26px;font-size:.83rem;color:#6c7f99}
+
+  /* ---------- shots ---------- */
+  .shot{margin:8px 0 70px}
+  .frame{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:12px;box-shadow:0 24px 60px -22px rgba(0,0,0,.8)}
+  .frame .bar{display:flex;gap:6px;padding:4px 6px 11px}
+  .frame .bar i{width:10px;height:10px;border-radius:50%;background:#2b3849;font-style:normal}
+  .ph{aspect-ratio:16/9;border-radius:9px;background:
+    radial-gradient(760px 260px at 22% 8%,rgba(77,171,247,.14),transparent 60%),
+    radial-gradient(520px 300px at 84% 92%,rgba(177,151,252,.12),transparent 60%),
+    #0d141d;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;
+    color:#4a5c74;font-size:.9rem;border:1px dashed #1e2937}
+  .ph svg{width:44px;height:44px;opacity:.5}
+
+  /* ---------- sections ---------- */
+  section{padding:60px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.4vw,2.05rem);font-weight:750;letter-spacing:-.02em;text-align:center}
+  .h2sub{text-align:center;color:var(--txt2);margin-top:12px;max-width:560px;margin-left:auto;margin-right:auto}
+  .grid{display:grid;gap:16px;margin-top:38px}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  @media(max-width:820px){.g3,.g2{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .card .ic{width:38px;height:38px;border-radius:10px;background:rgba(77,171,247,.11);
+    display:flex;align-items:center;justify-content:center;margin-bottom:14px;color:var(--acc)}
+  .card .ic svg{width:20px;height:20px}
+  .card h3{font-size:1.06rem;font-weight:680;margin-bottom:7px}
+  .card p{color:var(--txt2);font-size:.93rem}
+  .card ul{margin:11px 0 0 17px;color:var(--txt2);font-size:.9rem}
+  .card li{margin-bottom:4px}
+
+  /* steps */
+  .steps{counter-reset:s}
+  .step{position:relative;padding-left:46px}
+  .step:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:20px;
+    width:28px;height:28px;border-radius:50%;background:var(--bg2);border:1px solid var(--line);
+    display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:700;color:var(--acc)}
+
+  /* format table */
+  table{width:100%;border-collapse:collapse;margin-top:32px;font-size:.93rem}
+  th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line)}
+  th{color:var(--txt2);font-weight:600;font-size:.82rem;text-transform:uppercase;letter-spacing:.05em}
+  td{color:var(--txt2)}
+  td:first-child{color:var(--txt);font-weight:600}
+  .tag{display:inline-block;font-size:.74rem;padding:2px 8px;border-radius:5px;
+    background:rgba(105,219,124,.12);color:var(--acc2);font-weight:600}
+
+  /* privacy callout */
+  .callout{background:linear-gradient(90deg,rgba(77,171,247,.08),rgba(177,151,252,.05));
+    border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:10px;padding:18px 20px}
+  .callout strong{color:var(--txt)}
+
+  /* faq */
+  .qa{border-bottom:1px solid var(--line);padding:18px 0}
+  .qa:last-child{border-bottom:0}
+  .qa summary{cursor:pointer;font-weight:620;font-size:1rem;list-style:none;
+    display:flex;justify-content:space-between;align-items:center;gap:14px}
+  .qa summary::-webkit-details-marker{display:none}
+  .qa summary:after{content:"+";color:var(--acc);font-size:1.3rem;flex:none}
+  .qa[open] summary:after{content:"–"}
+  .qa p{color:var(--txt2);font-size:.93rem;margin-top:11px}
+
+  /* ---------- footer ---------- */
+  footer{border-top:1px solid var(--line);padding:40px 0 56px;color:#6c7f99;font-size:.87rem}
+  .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+  .foot .links{display:flex;gap:20px;flex-wrap:wrap}
+  .copy{margin-top:22px;font-size:.8rem;color:#4f6178}
+  .placeholder{color:var(--warn);font-weight:600}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="/"><span class="mark">C</span>Cratelo</a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#formats">Formats</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://github.com/yinchiine/cratelo">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<div class="wrap hero">
+  <div class="badge"><i></i> Free trial · 50 photos · No account required</div>
+  <h1>Open iPhone photos on Windows.<br><span class="grad">Convert &amp; merge, offline.</span></h1>
+  <p class="sub">Cratelo views HEIC/HEIF files natively, batch converts them to JPG or PNG, and merges any images into a single PDF. Everything runs on your PC — nothing is uploaded.</p>
+  <div class="cta">
+    <a class="btn btn-p" href="https://apps.microsoft.com/detail/9XXXXXXXXXXX">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M0 3.4 9.5 2v9.2H0V3.4Zm10.5-1.5L24 0v11.3H10.5V1.9ZM0 12.9h9.5V22L0 20.6v-7.7Zm10.5 0H24V24L10.5 22.1v-9.2Z"/></svg>
+      Get it from Microsoft Store
+    </a>
+    <a class="btn btn-s" href="#features">See features</a>
+  </div>
+  <p class="meta">Windows 10 / 11 · x64 · English, 简体中文, 日本語</p>
+  <p class="store-note">Store listing goes live after certification. Direct download: <a href="https://github.com/yinchiine/cratelo/releases">GitHub Releases</a></p>
+</div>
+
+<!-- ===== SCREENSHOT ===== -->
+<div class="wrap shot">
+  <div class="frame">
+    <div class="bar"><i></i><i></i><i></i></div>
+    <div class="ph">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+        <rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/>
+        <path d="m3 16 4.5-4.5L11 15l3.5-3.5L21 17"/>
+      </svg>
+      App screenshot — replace this placeholder with a real capture
+    </div>
+  </div>
+</div>
+
+<!-- ===== FEATURES ===== -->
+<section id="features">
+  <div class="wrap">
+    <h2>Everything you need for iPhone photos</h2>
+    <p class="h2sub">Built for the moment you plug in your phone and Windows refuses to open half the files.</p>
+    <div class="grid g3">
+      <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>View HEIC / HEIF</h3>
+        <p>Opens iPhone photos directly. No codec packs, no extension installs, no "file format not supported".</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2M12 3v13m0-13L8 7.5M12 3l4 4.5"/></svg></div>
+        <h3>Batch convert</h3>
+        <p>Convert entire folders to JPG or PNG in one pass. Quality and resize options included.</p>
+        <ul><li>Keeps EXIF dates</li><li>Preserves folder structure</li></ul>
+      </div>
+      <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h9l4 4v14a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z"/><path d="M9 13h6M9 17h4M14 3v5h5"/></svg></div>
+        <h3>Merge to PDF</h3>
+        <p>Combine photos, scans and screenshots into one PDF. Drag to reorder pages before exporting.</p>
+      </div>
+    </div>
+    <div class="grid g2" style="margin-top:16px">
+      <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></div>
+        <h3>Slideshow &amp; quick look</h3>
+        <p>Full-screen viewing with keyboard navigation. Flip through a whole trip's worth of photos without leaving the app.</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
+        <h3>Fully offline</h3>
+        <p>No login, no cloud, no telemetry. Your photos never leave the machine — decoding happens locally.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HOW ===== -->
+<section id="how">
+  <div class="wrap">
+    <h2>Three steps</h2>
+    <p class="h2sub">No codec packs, no command line, no account sign-up.</p>
+    <div class="grid g3 steps">
+      <div class="card step">
+        <h3>Install</h3>
+        <p>Get Cratelo from the Microsoft Store, or grab the installer from GitHub Releases.</p>
+      </div>
+      <div class="card step">
+        <h3>Drop your photos</h3>
+        <p>Drag a folder of HEIC files onto the window, or use File → Open. Mixed folders work fine.</p>
+      </div>
+      <div class="card step">
+        <h3>Convert or merge</h3>
+        <p>Pick "Convert" for JPG/PNG, or "Merge to PDF" to bind everything into one document.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FORMATS ===== -->
+<section id="formats">
+  <div class="wrap">
+    <h2>Supported formats</h2>
+    <table>
+      <thead><tr><th>Operation</th><th>Input</th><th>Output</th></tr></thead>
+      <tbody>
+        <tr><td>View</td><td>HEIC, HEIF, JPG, PNG, BMP, WebP</td><td>—</td></tr>
+        <tr><td>Convert</td><td>HEIC, HEIF</td><td>JPG, PNG <span class="tag">batch</span></td></tr>
+        <tr><td>Merge</td><td>HEIC, JPG, PNG</td><td>PDF <span class="tag">reorderable</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ===== PRIVACY ===== -->
+<section id="privacy">
+  <div class="wrap">
+    <h2>Your photos stay on your PC</h2>
+    <p class="h2sub">Short version: there is no server, so there is nothing to upload to.</p>
+    <div class="callout" style="margin-top:32px">
+      <p><strong>Cratelo processes everything locally.</strong> No photos, filenames or metadata are sent to any remote server. There is no account, no cloud sync and no analytics telemetry. Cratelo only reads the files you explicitly open, and writes output to the folder you choose.</p>
+    </div>
+    <div class="grid g2" style="margin-top:20px">
+      <div class="card">
+        <h3>What we never collect</h3>
+        <ul><li>Photo contents or thumbnails</li><li>File paths and folder names</li><li>Device or hardware identifiers</li><li>Usage behaviour and crash logs</li></ul>
+      </div>
+      <div class="card">
+        <h3>What leaves your machine</h3>
+        <p>Nothing. The only network request Cratelo can make is an optional update check against the Microsoft Store.</p>
+        <p style="margin-top:10px">Full text: <a href="https://github.com/yinchiine/cratelo/blob/main/docs/privacy.md">Privacy Policy</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section id="faq">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <div style="margin-top:30px">
+      <details class="qa" open>
+        <summary>Why won't Windows open my iPhone photos?</summary>
+        <p>iPhone captures in HEIC by default. Windows only decodes HEIC if you paid for the HEIF Image Extensions from the Store. Cratelo bundles its own decoder, so it works on a clean Windows install.</p>
+      </details>
+      <details class="qa">
+        <summary>Does conversion reduce image quality?</summary>
+        <p>JPG output is adjustable, defaulting to high quality. PNG is lossless. The original HEIC file is never modified or deleted.</p>
+      </details>
+      <details class="qa">
+        <summary>Is my trial limited?</summary>
+        <p>The free trial covers 50 photos. No credit card, no account. The full version removes the limit with a one-time purchase through the Microsoft Store.</p>
+      </details>
+      <details class="qa">
+        <summary>Does it work on Windows 10?</summary>
+        <p>Yes — Windows 10 and 11, x64. ARM devices are not supported in this release.</p>
+      </details>
+      <details class="qa">
+        <summary>Where can I report a bug?</summary>
+        <p><a href="https://github.com/yinchiine/cratelo/issues">Open an issue on GitHub</a>, or email <span class="placeholder">support@…</span></p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="wrap foot">
+    <div>
+      <div class="logo" style="margin-bottom:10px"><span class="mark">C</span>Cratelo</div>
+      <div>HEIC Viewer &amp; PDF Merger for Windows</div>
+    </div>
+    <div class="links">
+      <a href="#features">Features</a>
+      <a href="https://github.com/yinchiine/cratelo">GitHub</a>
+      <a href="https://github.com/yinchiine/cratelo/blob/main/docs/privacy.md">Privacy Policy</a>
+      <a href="https://github.com/yinchiine/cratelo/blob/main/docs/terms.md">Terms</a>
+      <a href="https://apps.microsoft.com/detail/9XXXXXXXXXXX">Microsoft Store</a>
+    </div>
+  </div>
+  <div class="wrap copy">© <span id="y"></span> Cratelo. All rights reserved. Microsoft and Windows are trademarks of Microsoft Corporation.</div>
+</footer>
+
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
