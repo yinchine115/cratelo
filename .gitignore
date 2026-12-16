@@ -1,0 +1,60 @@
+# ===== 绝对不能提交：签名密钥与证书 =====
+*.pfx
+*.p12
+*.key
+*.pem
+*.cer
+*.pvk
+*.spc
+signing/
+certs/
+secrets/
+
+# ===== 构建产物 =====
+bin/
+obj/
+out/
+build/
+dist/
+publish/
+AppPackages/
+BundleArtifacts/
+*.appxsym
+*.appxmanifest.bak
+
+# ===== Visual Studio / .NET =====
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vscode/settings.json
+_ReSharper*/
+*.DotSettings.user
+.idea/
+
+# ===== 测试与日志 =====
+TestResults/
+*.log
+logs/
+coverage/
+
+# ===== 大文件：安装包本体（走 Release 上传，不进仓库）=====
+*.msix
+*.msixupload
+*.appx
+*.appxbundle
+
+# ===== 系统与编辑器 =====
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*~
+*.tmp
+*.swp
+
+# ===== 本地配置 =====
+.env
+.env.local
+appsettings.local.json
