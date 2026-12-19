@@ -1,58 +1,68 @@
-# Cratelo
+# Cratelo — Open iPhone Photos on Windows
 
-**HEIC viewer & PDF merger for Windows.**
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Available-0078D7)](https://apps.microsoft.com/detail/9NXT8FMNNH8R)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-lightgrey)](https://apps.microsoft.com/detail/9NXT8FMNNH8R)
+[![Pricing](https://img.shields.io/badge/Pricing-One--time%20purchase-brightgreen)](https://apps.microsoft.com/detail/9NXT8FMNNH8R)
 
-Cratelo reads iPhone photos natively. HEIC thumbnails render without conversion, and you can batch-export or merge selections into a single PDF. Everything runs offline on your PC — nothing is uploaded.
+Cratelo opens iPhone photos on Windows. View **HEIC / HEIF** directly, batch convert to
+**JPG / PNG**, or merge multiple photos into a single **PDF**. Everything runs locally —
+no upload, no account, no subscription.
 
-> Cratelo is **closed-source commercial software**. This repository distributes release assets and documentation only. Source code is not public.
+> 🌐 Website: **https://cratelo.getlifescheduler.com/**
 
 ---
 
 ## Get it
 
-| Channel | Link |
-|---|---|
-| Microsoft Store | https://apps.microsoft.com/detail/9NXT8FMNNH8R |
-| Direct download | [GitHub Releases](../../releases) |
+**[▶ Get from Microsoft Store](https://apps.microsoft.com/detail/9NXT8FMNNH8R)**
 
-**Requirements:** Windows 10 / 11 · x64
+- Automatic updates, no admin rights required
+- Search **Cratelo** in Microsoft Store
+- Windows 10 / 11 · x64
 
-**Languages:** English · 简体中文 · 繁體中文 · 日本語
-
-### Pricing
-
-One-time purchase, **no subscription, no free trial**. A single license covers the full feature set.
+Microsoft Store is the **only** distribution channel. No sideload package is published.
 
 ---
 
 ## Features
 
-- Native HEIC decoding — no codec packs, no cloud conversion
-- Fast thumbnail grid for large iPhone albums
-- Batch export to JPG / PNG
-- Merge selections into one PDF, order preserved
-- Full offline operation
+- **View HEIC / HEIF** — open iPhone photos without the paid HEIF codec or any third-party decoder
+- **Batch convert** — hundreds of HEIC files to JPG or PNG in one pass, quality preserved
+- **Merge to PDF** — combine any number of photos into one PDF, in your chosen order
+- **Fully offline** — no account, no upload, no telemetry; photos never leave your PC
+- **Native & fast** — native Windows app, instant start, no lag on large batches
+- **Keeps metadata** — EXIF, timestamps and orientation are preserved
 
----
+## Supported formats
+
+| | Formats |
+|---|---|
+| **Open** | HEIC, HEIF, JPG, PNG, BMP, WebP |
+| **Save as** | JPG, PNG, PDF |
+
+## Pricing
+
+**One-time purchase — no subscription, no free trial.**
+
+All features included, no in-app purchases, free updates through the Store.
 
 ## Privacy
 
-Cratelo accesses photos only when you pick a folder, and never uploads them. No analytics, no telemetry, no account required.
-
-See [privacy.html](privacy.html) and [terms.html](terms.html).
-
----
+No upload, no account, no telemetry. See the
+[Privacy Policy](https://cratelo.getlifescheduler.com/privacy.html).
 
 ## Support
 
-- Issues & feature requests: [GitHub Issues](../../issues)
-- Email: yinchine@getlifescheduler.com
-- Website: https://cratelo.getlifescheduler.com/
-
----
+- **Email:** yinchine@getlifescheduler.com
+- **Website:** https://cratelo.getlifescheduler.com/
+- **Issues:** https://github.com/yinchine/cratelo/issues
 
 ## License
 
-Cratelo is proprietary software. The source code is not released under any open-source license. These repository files (documentation and web assets) are © yinchine.
+Copyright © 2026 Cratelo. All rights reserved.
 
-© 2026 yinchine. All rights reserved.
+This is **proprietary commercial software**, not open source. The source code is not
+licensed for use, copying, modification or distribution. The repository is public for
+transparency, issue reporting and release notes only.
+
+See [SECURITY.md](SECURITY.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
