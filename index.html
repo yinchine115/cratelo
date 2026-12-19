@@ -63,11 +63,17 @@
   .store-note{margin-top:26px;font-size:.83rem;color:#6c7f99}
 
   /* ---------- shots ---------- */
-  .shot{margin:8px 0 70px}
-  .frame{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
-    padding:12px;box-shadow:0 24px 60px -22px rgba(0,0,0,.8)}
-  .frame .bar{display:flex;gap:6px;padding:4px 6px 11px}
-  .frame .bar i{width:10px;height:10px;border-radius:50%;background:#2b3849;font-style:normal}
+  /* 裸图：不加窗口套子，截图本身就是窗口。居中 + 最大宽度约束 */
+  .shot{margin:8px auto 70px;text-align:center}
+  .shot figure{margin:0 auto;max-width:960px}
+  .shot img{
+    display:block;width:100%;height:auto;margin:0 auto;
+    border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:0 24px 60px -22px rgba(0,0,0,.8);
+    background:var(--card);
+  }
+  .shot figcaption{margin-top:12px;font-size:.84rem;color:#6c7f99}
+  /* 占位图样式（无真实截图时用） */
   .ph{aspect-ratio:16/9;border-radius:9px;background:
     radial-gradient(760px 260px at 22% 8%,rgba(77,171,247,.14),transparent 60%),
     radial-gradient(520px 300px at 84% 92%,rgba(177,151,252,.12),transparent 60%),
@@ -75,9 +81,6 @@
     display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;
     color:#4a5c74;font-size:.9rem;border:1px dashed #1e2937}
   .ph svg{width:44px;height:44px;opacity:.5}
-  /* ===== 新增：真实截图适配 ===== */
-  .ph{padding:0;overflow:hidden}
-  .ph img{display:block;width:100%;height:100%;object-fit:cover}
 
   /* ---------- sections ---------- */
   section{padding:60px 0;border-top:1px solid var(--line)}
@@ -169,12 +172,12 @@
 
 <!-- ===== SCREENSHOT ===== -->
 <div class="wrap shot">
-  <div class="frame">
-    <div class="bar"><i></i><i></i><i></i></div>
-    <div class="ph">
-      <img src="screenshot_mainframe1920x1080.png" alt="Cratelo 主界面 — HEIC 照片浏览与批量转换">
-    </div>
-  </div>
+  <figure>
+    <img src="screenshot_mainframe1920x1080.png"
+         alt="Cratelo 主界面 — iPhone 相册浏览、HEIC 缩略图与右键菜单"
+         width="1920" height="1080" loading="eager">
+    <figcaption>Cratelo — 直接读取 iPhone 相册，HEIC 缩略图原生显示，支持批量导出与合并 PDF</figcaption>
+  </figure>
 </div>
 
 <!-- ===== FEATURES ===== -->
