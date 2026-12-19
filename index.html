@@ -10,6 +10,8 @@
 <meta property="og:title" content="Cratelo — HEIC Viewer &amp; PDF Merger for Windows">
 <meta property="og:description" content="Open iPhone HEIC photos on Windows, batch convert to JPG/PNG, merge into PDF.">
 <meta property="og:url" content="https://cratelo.getlifescheduler.com/">
+<!-- 截图：换成真实图片后，og:image 会自动被社交平台抓取 -->
+<meta property="og:image" content="https://cratelo.getlifescheduler.com/screenshot_mainframe1920x1080.png">
 <style>
   :root{
     --bg:#0b0f14; --bg2:#111823; --card:#151d29; --line:#222d3d;
@@ -73,6 +75,9 @@
     display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;
     color:#4a5c74;font-size:.9rem;border:1px dashed #1e2937}
   .ph svg{width:44px;height:44px;opacity:.5}
+  /* ===== 新增：真实截图适配 ===== */
+  .ph{padding:0;overflow:hidden}
+  .ph img{display:block;width:100%;height:100%;object-fit:cover}
 
   /* ---------- sections ---------- */
   section{padding:60px 0;border-top:1px solid var(--line)}
@@ -152,7 +157,7 @@
   <h1>Open iPhone photos on Windows.<br><span class="grad">Convert &amp; merge, offline.</span></h1>
   <p class="sub">Cratelo views HEIC/HEIF files natively, batch converts them to JPG or PNG, and merges any images into a single PDF. Everything runs on your PC — nothing is uploaded.</p>
   <div class="cta">
-    <a class="btn btn-p" href="https://apps.microsoft.com/detail/9XXXXXXXXXXX">
+    <a class="btn btn-p" href="https://apps.microsoft.com/detail/9NXT8FMNNH8R">
       <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M0 3.4 9.5 2v9.2H0V3.4Zm10.5-1.5L24 0v11.3H10.5V1.9ZM0 12.9h9.5V22L0 20.6v-7.7Zm10.5 0H24V24L10.5 22.1v-9.2Z"/></svg>
       Get it from Microsoft Store
     </a>
@@ -167,11 +172,7 @@
   <div class="frame">
     <div class="bar"><i></i><i></i><i></i></div>
     <div class="ph">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
-        <rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/>
-        <path d="m3 16 4.5-4.5L11 15l3.5-3.5L21 17"/>
-      </svg>
-      App screenshot — replace this placeholder with a real capture
+      <img src="screenshot_mainframe1920x1080.png" alt="Cratelo 主界面 — HEIC 照片浏览与批量转换">
     </div>
   </div>
 </div>
@@ -314,7 +315,7 @@
       <a href="https://github.com/yinchine/cratelo">GitHub</a>
       <a href="privacy.html">Privacy Policy</a>
       <a href="terms.html">Terms</a>
-      <a href="https://apps.microsoft.com/detail/9XXXXXXXXXXX">Microsoft Store</a>
+      <a href="https://apps.microsoft.com/detail/9NXT8FMNNH8R">Microsoft Store</a>
     </div>
   </div>
   <div class="wrap copy">© <span id="y"></span> Cratelo. All rights reserved. Microsoft and Windows are trademarks of Microsoft Corporation.</div>
