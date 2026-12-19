@@ -46,8 +46,8 @@ See [privacy.html](privacy.html) and [terms.html](terms.html).
 ## Support
 
 - Issues & feature requests: [GitHub Issues](../../issues)
-- Email: support@picscope.getlifescheduler.com
-- Website: https://picscope.getlifescheduler.com/
+- Email: yinchine@getlifescheduler.com
+- Website: https://cratelo.getlifescheduler.com/
 
 ---
 
