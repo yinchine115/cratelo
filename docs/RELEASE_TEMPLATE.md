@@ -4,7 +4,7 @@
 
 Windows 上直接打开 iPhone 照片（HEIC/HEIF），批量转成 JPG/PNG，或合并成 PDF。全程本地处理，不上传。
 
-**[Get it from Microsoft Store](https://apps.microsoft.com/detail/9XXXXXXXXXXX)** · Windows 10 / 11 · x64
+**[Get it from Microsoft Store](https://apps.microsoft.com/detail/9NXT8FMNNH8R)** · Windows 10 / 11 · x64
 
 ## 安装
 
