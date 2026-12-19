@@ -1,13 +1,40 @@
-# 仓库说明 / About this repository
+# Cratelo — Convert & merge, offline
 
-本文件仅对访客可见（`.github` 目录有特殊展示规则），用于说明仓库定位。
+**Cratelo** is a closed-source commercial Windows app for iPhone photos: native HEIC/HEIF viewing and conversion, plus PDF merging. Everything runs locally on your PC — nothing is uploaded.
 
-**Cratelo 是闭源商业软件。** 本仓库不发布源代码，仅用于：
+> Available on the [Microsoft Store](https://apps.microsoft.com/detail/9NXT8FMNNH8R). Windows 10 / 11 · x64.
 
-- Release 安装包分发
-- 文档（隐私政策、使用条款）
-- 问题反馈与功能建议
+## What it does
 
-源代码位于私有仓库，不对外提供。
+- **Reads iPhone albums directly** from the DCIM folder, grouped by date
+- **Native HEIC/HEIF thumbnails** — no codec pack, no cloud round-trip
+- **Batch convert** HEIC to JPG or PNG
+- **Merge** any selection of images into a single PDF
+- **Fully offline** — all processing happens on your machine
 
-如需查阅文档，请看根目录 [README.md](../README.md)。
+## Repository
+
+This repository is **not** the source code. Cratelo is closed-source commercial software. It is used only to host:
+
+- Release installers ([GitHub Releases](../../releases))
+- Documentation — [Privacy Policy](privacy.html) · [Terms of Use](terms.html)
+- Issue reports and feature requests
+
+The source code lives in a private repository and is not distributed.
+
+## Get it
+
+| Channel | Link |
+|---|---|
+| Microsoft Store | [apps.microsoft.com/detail/9NXT8FMNNH8R](https://apps.microsoft.com/detail/9NXT8FMNNH8R) |
+| Direct download | [GitHub Releases](../../releases) |
+
+## Support
+
+- Website: [picscope.getlifescheduler.com](https://picscope.getlifescheduler.com/)
+- Bugs and suggestions: [open an issue](../../issues)
+- Security: see [SECURITY.md](SECURITY.md)
+
+## License
+
+Copyright © 2026 yinchine. All rights reserved. This software is licensed, not sold, and is provided under the terms in [terms.html](terms.html).
